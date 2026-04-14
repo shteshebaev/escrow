@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;700;900&display=swap");
+
+:root {
+  --app-content-max: 1578px;
+  --app-side-gutter: 171px;
+  --app-topbar-height: 165px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Geologica", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #222;
+  background: #f8f8f8;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  font-family: inherit;
+}
+
+// Responsive content gutter — tighter on tablet.
+.app-shell {
+  --gutter: 171px;
+
+  @media (max-width: 1280px) {
+    --gutter: 40px;
+  }
+  @media (max-width: 768px) {
+    --gutter: 20px;
+  }
+}
